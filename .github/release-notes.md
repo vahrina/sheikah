@@ -8,6 +8,15 @@ curl -fsSL https://raw.githubusercontent.com/vahrina/sheikah/main/install.sh -o 
 bash install.sh
 ```
 
+### portable
+
+grab `sheikah-vX.Y.Z-<arch>-portable.tar.gz`, extract & run - fzf is bundled, slates live in the `data/` directory next to the binary
+
+```sh
+tar -xzf sheikah-*-portable.tar.gz && cd sheikah-*-portable
+./sheikah init
+```
+
 ### manual installation
 
 grab the desired `sheikah-vX.Y.Z-<arch>.tar.gz` for your cpu architechture from [releases](https://github.com/vahrina/sheikah/releases/latest), then:
