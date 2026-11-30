@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/vahrina/sheikah/actions/workflows/ci.yml"><img src="https://github.com/vahrina/sheikah/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
   <a href="https://github.com/vahrina/sheikah/releases/latest"><img src="https://img.shields.io/github/v/release/vahrina/sheikah" alt="release"></a>
+  <a href="https://crates.io/crates/sheikah"><img src="https://img.shields.io/crates/v/sheikah" alt="crates.io"></a>
   <img src="https://img.shields.io/badge/license-mit-blue" alt="mit">
 </p>
 
