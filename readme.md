@@ -35,6 +35,17 @@ bash install.sh
 
 > don't forget to press <kbd>q</kbd> to exit the inspection
 
+### <ins>portable</ins>
+
+grab `sheikah-vX.Y.Z-<arch>-portable.tar.gz` from [releases](https://github.com/vahrina/sheikah/releases), extract & go. fzf is bundled & slates live in `data/` next to the binary, so the whole directory travels
+
+```sh
+tar -xzf sheikah-*-portable.tar.gz && cd sheikah-*-portable
+./sheikah init
+```
+
+> deleting `data/` turns it back into a normal install using `~/.sheikah`
+
 ### <ins>manual</ins>
 
 grab `sheikah-vX.Y.Z-<arch>.tar.gz` from [releases](https://github.com/vahrina/sheikah/releases), then:
