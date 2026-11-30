@@ -7,6 +7,7 @@ mod clip;
 mod commands;
 mod config;
 mod entry;
+mod portable;
 mod signal;
 mod slate;
 mod theme;
@@ -17,6 +18,7 @@ mod ui;
 mod tests;
 
 fn main() {
+    portable::init();
     signal::install();
     if let Some(dir) = askpass::invoked() {
         askpass::respond(&dir);

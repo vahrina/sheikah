@@ -1036,11 +1036,11 @@ fn cmd_doctor(name: Option<&str>) -> Result<()> {
     let dir = slate::dir()?;
     rows.push(match mode(&dir) {
         Some(m) => [
-            "~/.sheikah".into(),
+            tilde(&dir),
             format!("{m:o}"),
             if m == 0o700 { "ok" } else { "should be 700" }.into(),
         ],
-        None => ["~/.sheikah".into(), "-".into(), "missing".into()],
+        None => [tilde(&dir), "-".into(), "missing".into()],
     });
     let slates = match name {
         Some(n) => slate::resolve(Some(n)).into_iter().collect(),

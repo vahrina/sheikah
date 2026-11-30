@@ -49,6 +49,9 @@ enum Stored {
 }
 
 pub(crate) fn dir() -> Result<PathBuf> {
+    if let Some(d) = crate::portable::data_dir() {
+        return Ok(d);
+    }
     let home = var_os("HOME")
         .or_else(|| var_os("XDG_DATA_HOME"))
         .context("neither $HOME nor $XDG_DATA_HOME is set")?;
